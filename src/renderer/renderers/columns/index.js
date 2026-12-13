@@ -15,8 +15,8 @@ const LAYOUT_GRIDS = {
 /**
  * Columns layout block renderer
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} _locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').ColumnsBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} _locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').ColumnsBlock>}
  */
 export function createColumnsRenderer(classPrefix, _locale) {
     return {
@@ -25,8 +25,8 @@ export function createColumnsRenderer(classPrefix, _locale) {
         styles: [styles],
 
         /**
-         * @param {import('../../../shared/blockDataTypes.js').ColumnsBlock} block
-         * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+         * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').ColumnsBlock} block
+         * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
          * @returns {HTMLElement}
          */
         render(block, parseInline, context = { ownerDocument: globalThis.document }) {
